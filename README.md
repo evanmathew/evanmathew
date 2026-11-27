@@ -128,26 +128,6 @@ Data Engineer focused on **reliable, validated pipelines** — Python and PySpar
 
 ---
 
-### GitHub Stats
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/evanmathew/evanmathew/main/metrics.svg" alt="GitHub metrics" width="100%"/>
-<br/>
-<img src="https://streak-stats.demolab.com?user=evanmathew&theme=default&hide_border=true" width="70%"/>
-</div>
-
----
-
-### Activity City
-
-<div align="center">
-<sub>Every building is a day of commits — the busier the day, the taller the tower.</sub>
-<br/><br/>
-<img src="https://raw.githubusercontent.com/evanmathew/evanmathew/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution skyline" width="100%"/>
-</div>
-
----
-
 <div align="center">
 <sub>Thanks for stopping by — let's build something great together.</sub>
 </div>
