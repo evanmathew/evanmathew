@@ -3,7 +3,7 @@
 <table width="100%" cellpadding="26" cellspacing="0" border="1">
 <tr>
 <td colspan="3" align="center" valign="middle">
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=38&duration=3200&pause=1000&color=0F172A&center=true&vCenter=true&width=760&height=64&lines=Hi%2C+I%27m+Evan+Saju+Mathew;Data+Engineer;I+build+reliable%2C+validated+pipelines" alt="Evan Saju Mathew"/>
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=38&duration=3200&pause=1000&color=E26F8F&center=true&vCenter=true&width=760&height=64&lines=Hi%2C+I%27m+Evan+Saju+Mathew;Data+Engineer;I+build+reliable%2C+validated+pipelines" alt="Evan Saju Mathew"/>
 <h3>PySpark · Kafka · dbt · Azure · Microsoft Fabric</h3>
 <p>📍 New Delhi, India &nbsp;·&nbsp; 🕐 IST (UTC+5:30) &nbsp;·&nbsp; <img src="https://img.shields.io/badge/open_to-collaborate-16A34A?style=flat-square" alt="Open to collaborate"/></p>
 </td>
