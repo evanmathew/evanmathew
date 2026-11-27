@@ -1,18 +1,29 @@
 <div align="center">
 
-<table width="90%" cellpadding="18" cellspacing="0" border="1">
+<table width="100%" cellpadding="26" cellspacing="0" border="1">
 <tr>
-<td width="150" align="center" valign="middle">
-<img src="https://github.com/evanmathew.png?size=240" width="120" height="120" alt="Evan Mathew"/>
-</td>
-<td align="left" valign="middle">
-<h3>Evan Saju Mathew</h3>
-<p><b>Data Engineer</b> · PySpark · Kafka · dbt · Azure · Microsoft Fabric</p>
+<td colspan="3" align="center" valign="middle">
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=38&duration=3200&pause=1000&color=0F172A&center=true&vCenter=true&width=760&height=64&lines=Hi%2C+I%27m+Evan+Saju+Mathew;Data+Engineer;I+build+reliable%2C+validated+pipelines" alt="Evan Saju Mathew"/>
+<h3>PySpark · Kafka · dbt · Azure · Microsoft Fabric</h3>
 <p>📍 New Delhi, India &nbsp;·&nbsp; 🕐 IST (UTC+5:30) &nbsp;·&nbsp; <img src="https://img.shields.io/badge/open_to-collaborate-16A34A?style=flat-square" alt="Open to collaborate"/></p>
 </td>
 </tr>
 <tr>
-<td colspan="2" align="center">
+<td width="33%" align="center" valign="top">
+<b>🏢 Current</b><br/>
+<sub>Analyst @ Hitachi Digital<br/>Gurugram, India</sub>
+</td>
+<td width="34%" align="center" valign="top">
+<b>🎯 Focus</b><br/>
+<sub>Lakehouse &amp; streaming pipelines<br/>Medallion · SCD2 · CDC</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<b>⚡ Impact</b><br/>
+<sub>35+ ADF pipelines<br/>500K+ records / day</sub>
+</td>
+</tr>
+<tr>
+<td colspan="3" align="center">
 <a href="https://github.com/evanmathew"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
 <a href="https://linkedin.com/in/evanmathew"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:evansajumathew@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
