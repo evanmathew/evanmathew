@@ -68,13 +68,13 @@ Data Engineer focused on **reliable, validated pipelines** — Python and PySpar
 <h3>📈 Real-Time Crypto Data Platform</h3>
 <p>Live crypto prices from the CoinGecko API stream through AWS MSK Kafka and Lambda into Snowflake, then flow through a 3-layer dbt model with SCD Type 2 snapshots and 12 tests. Airflow runs it every 5 minutes.</p>
 <p><img src="https://img.shields.io/badge/Kafka%20(MSK)-231F20?style=flat-square&logo=apachekafka&logoColor=white"/> <img src="https://img.shields.io/badge/AWS%20Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white"/> <img src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white"/> <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white"/> <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white"/></p>
-<a href="https://github.com/evanmathew"><b>View repo →</b></a>
+<a href="https://github.com/evanmathew/crypto-realtime-data-platform"><b>View repo →</b></a>
 </td>
 <td width="50%" valign="top">
 <h3>🏦 NoyaPay Bank Data Pipeline</h3>
 <p>Event-triggered PySpark + Delta Lake medallion pipeline on Fabric. It quarantines bad records, checks cards with Luhn validation and masks them to the last 4 digits, and scores fraud/AML risk. Feeds a Gold star schema and RFM / spend marts.</p>
 <p><img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white"/> <img src="https://img.shields.io/badge/Delta%20Lake-00ADD4?style=flat-square"/> <img src="https://img.shields.io/badge/Microsoft%20Fabric-117865?style=flat-square"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white"/></p>
-<a href="https://github.com/evanmathew"><b>View repo →</b></a>
+<a href="https://github.com/evanmathew/noya-pay-bank-de-project"><b>View repo →</b></a>
 </td>
 </tr>
 </table>
