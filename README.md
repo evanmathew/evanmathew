@@ -60,6 +60,16 @@ Data Engineer focused on **reliable, validated pipelines** — Python and PySpar
 
 ---
 
+### Personal Portfolio
+
+Explore my interactive portfolio to learn more about my experience, skills, and data engineering projects.
+
+[![Preview of Evan Saju Mathew’s personal portfolio](assets/portfolio-preview.webp)](https://evansajumathew.vercel.app/)
+
+**[Visit my portfolio →](https://evansajumathew.vercel.app/)**
+
+---
+
 ### Featured Projects
 
 <table>
