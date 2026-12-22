@@ -25,7 +25,7 @@
 <tr>
 <td colspan="3" align="center">
 <a href="https://github.com/evanmathew"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
-<a href="https://linkedin.com/in/evanmathew"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+<a href="https://linkedin.com/in/evansajumathew"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:evansajumathew@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
 <img src="https://komarev.com/ghpvc/?username=evanmathew&style=flat-square&color=0F172A&label=Profile+views"/>
 </td>
@@ -38,11 +38,11 @@
 
 ### About
 
-Data Engineer focused on **reliable, validated pipelines** — Python and PySpark ETL, incremental on-premises-to-cloud migrations, and automated data quality checks. Currently an Analyst at **Hitachi Digital (formerly GlobalLogic)**, building lakehouse pipelines with ADF, ADLS Gen2, Microsoft Fabric and Delta Lake.
+Data engineering-focused Analyst with three years in data-focused roles, developing Python and SQL ingestion pipelines, supporting Azure Data Factory, and validating production datasets. At **Hitachi Digital (formerly GlobalLogic)**, I work on incremental ingestion, data quality and reliable delivery. I also build portfolio projects with PySpark, Delta Lake, Microsoft Fabric, Kafka, Snowflake and dbt.
 
-- 🔭 Building streaming & CDC projects with Kafka, Debezium, Iceberg, Snowflake and dbt
+- 🔭 Building lakehouse and streaming projects with PySpark, Kafka, Snowflake and dbt
 - ⚙️ 35+ production ADF pipelines · 500K+ records processed per day
-- 💬 Ask me about medallion architecture, SCD Type 2 and incremental loads
+- 💬 Ask me about incremental loads, late-arriving data, data quality and medallion architecture
 
 ---
 
@@ -52,8 +52,8 @@ Data Engineer focused on **reliable, validated pipelines** — Python and PySpar
 |:--|:--|
 | **Languages** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/> <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash"/> |
 | **Data Engineering & Streaming** | <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark"/> <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Apache Kafka"/> <img src="https://img.shields.io/badge/Debezium%20CDC-91D443?style=flat-square" alt="Debezium CDC"/> <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Airflow"/> <img src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white" alt="dbt"/> |
-| **Databases & Lakehouse** | <img src="https://img.shields.io/badge/Delta%20Lake-00ADD4?style=flat-square" alt="Delta Lake"/> <img src="https://img.shields.io/badge/Apache%20Iceberg-2E6CA4?style=flat-square" alt="Apache Iceberg"/> <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black" alt="DuckDB"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/> |
-| **Cloud** | <img src="https://img.shields.io/badge/Azure%20ADLS%20Gen2-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure ADLS Gen2"/> <img src="https://img.shields.io/badge/Azure%20Data%20Factory-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure Data Factory"/> <img src="https://img.shields.io/badge/Azure%20Synapse-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure Synapse"/> <img src="https://img.shields.io/badge/Microsoft%20Fabric-117865?style=flat-square" alt="Microsoft Fabric"/> |
+| **Databases & Lakehouse** | <img src="https://img.shields.io/badge/Delta%20Lake-00ADD4?style=flat-square" alt="Delta Lake"/> <img src="https://img.shields.io/badge/Apache%20Iceberg-2E6CA4?style=flat-square" alt="Apache Iceberg"/> <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black" alt="DuckDB"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white" alt="Snowflake"/> |
+| **Cloud** | <img src="https://img.shields.io/badge/Azure%20ADLS%20Gen2-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure ADLS Gen2"/> <img src="https://img.shields.io/badge/Azure%20Data%20Factory-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure Data Factory"/> <img src="https://img.shields.io/badge/Azure%20Synapse-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure Synapse"/> <img src="https://img.shields.io/badge/Microsoft%20Fabric-117865?style=flat-square" alt="Microsoft Fabric"/> <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks"/> <img src="https://img.shields.io/badge/AWS%20MSK%20%26%20Lambda-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS MSK and Lambda"/> |
 | **Data Quality & DevOps** | <img src="https://img.shields.io/badge/Great%20Expectations-FF6310?style=flat-square" alt="Great Expectations"/> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/> <img src="https://img.shields.io/badge/CI/CD%20Pipelines-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI/CD Pipelines"/> |
 
 <sub>dbt: incremental models · SCD2 · tests</sub>
@@ -76,13 +76,13 @@ Explore my interactive portfolio to learn more about my experience, skills, and 
 <tr>
 <td width="50%" valign="top">
 <h3>📈 Real-Time Crypto Data Platform</h3>
-<p>Live crypto prices from the CoinGecko API stream through AWS MSK Kafka and Lambda into Snowflake, then flow through a 3-layer dbt model with SCD Type 2 snapshots and 12 tests. Airflow runs it every 5 minutes.</p>
+<p>CoinGecko data flows through AWS MSK Kafka and Lambda into Snowflake, then through incremental dbt models with SCD Type 2 snapshots and 12 data tests, orchestrated by Airflow.</p>
 <p><img src="https://img.shields.io/badge/Kafka%20(MSK)-231F20?style=flat-square&logo=apachekafka&logoColor=white"/> <img src="https://img.shields.io/badge/AWS%20Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white"/> <img src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white"/> <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white"/> <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white"/></p>
 <a href="https://github.com/evanmathew/crypto-realtime-data-platform"><b>View repo →</b></a>
 </td>
 <td width="50%" valign="top">
 <h3>🏦 NoyaPay Bank Data Pipeline</h3>
-<p>Event-triggered PySpark + Delta Lake medallion pipeline on Fabric. It quarantines bad records, checks cards with Luhn validation and masks them to the last 4 digits, and scores fraud/AML risk. Feeds a Gold star schema and RFM / spend marts.</p>
+<p>Event-driven PySpark and Delta Lake medallion pipeline on Microsoft Fabric, with schema validation, quarantine routing, PII masking, idempotent MERGE upserts and partitioned tables. Gold-layer dimensional datasets support transaction and risk analytics.</p>
 <p><img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white"/> <img src="https://img.shields.io/badge/Delta%20Lake-00ADD4?style=flat-square"/> <img src="https://img.shields.io/badge/Microsoft%20Fabric-117865?style=flat-square"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white"/></p>
 <a href="https://github.com/evanmathew/noya-pay-bank-de-project"><b>View repo →</b></a>
 </td>
@@ -106,8 +106,8 @@ Explore my interactive portfolio to learn more about my experience, skills, and 
 </td>
 <td valign="top">
 <b>Data Engineer Intern</b> &nbsp;·&nbsp; Blurby Fashions, New Delhi<br/>
-<img src="https://img.shields.io/badge/2022-2023-0F172A?style=flat-square"/><br/>
-<sub>Turned ADLS Gen2 clickstream Parquet data into Power BI dashboards on Fabric. Used OPTIMIZE + VACUUM to make queries 30% faster.</sub>
+<img src="https://img.shields.io/badge/Jan%E2%80%93Jul-2023-0F172A?style=flat-square"/><br/>
+<sub>Transformed ADLS Gen2 Parquet clickstream data into curated datasets for Power BI marketing dashboards. Used Delta Lake OPTIMIZE and VACUUM and PostgreSQL partitioning to improve query performance.</sub>
 </td>
 </tr>
 
@@ -118,8 +118,8 @@ Explore my interactive portfolio to learn more about my experience, skills, and 
 </td>
 <td valign="top">
 <b>Analyst</b> &nbsp;·&nbsp; Hitachi Digital (formerly GlobalLogic), Gurugram &nbsp; 📍<br/>
-<img src="https://img.shields.io/badge/2023-Present-16A34A?style=flat-square"/><br/>
-<sub>Built 35+ ADF pipelines for on-prem → PostgreSQL migration, with watermark loads that cut runtime 20–60%. Python ETL handling 500K+ records/day. Lookback-window ingestion for late data, Great Expectations checks and CI/CD alerting.</sub>
+<img src="https://img.shields.io/badge/Nov%202023-Present-16A34A?style=flat-square"/><br/>
+<sub>Managed 35+ ADF pipelines for on-premises-to-cloud PostgreSQL migrations and built Python ETL processing 500K+ records daily. Designed watermark and lookback ingestion with idempotent upserts, optimised PostgreSQL queries, and supported data quality, recovery and CI/CD alerting.</sub>
 </td>
 </tr>
 
