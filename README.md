@@ -70,6 +70,14 @@ Explore my interactive portfolio to learn more about my experience, skills, and 
 
 ---
 
+### LinkedIn
+
+I share walkthroughs of my data engineering projects, including how I handle late-arriving transactions and quarantine invalid records in Microsoft Fabric.
+
+**[Connect with me on LinkedIn →](https://linkedin.com/in/evansajumathew)**
+
+---
+
 ### Featured Projects
 
 <table>
