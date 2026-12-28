@@ -60,7 +60,7 @@ Data engineering-focused Analyst with three years in data-focused roles, develop
 
 ---
 
-### Personal Portfolio & Résumé
+### Personal Portfolio & Resume
 
 <table width="100%">
 <tr>
@@ -71,9 +71,9 @@ Data engineering-focused Analyst with three years in data-focused roles, develop
 <p><a href="https://evansajumathew.vercel.app/"><b>Visit my portfolio →</b></a></p>
 </td>
 <td width="50%" valign="top">
-<h3>My Résumé</h3>
+<h3>My Resume</h3>
 <p>View my professional experience, technical skills, projects, and qualifications.</p>
-<a href="https://drive.google.com/file/d/1SzeRPjezGtMOYp0bpcqpm5aQjq3PnCqz/view?usp=sharing"><img src="assets/resume-card.svg" alt="Evan Saju Mathew’s résumé PDF" width="440"/></a>
+<a href="https://drive.google.com/file/d/1SzeRPjezGtMOYp0bpcqpm5aQjq3PnCqz/view?usp=sharing"><img src="assets/resume-card.svg" alt="Evan Saju Mathew’s Resume PDF" width="440"/></a>
 <p><a href="https://drive.google.com/file/d/1SzeRPjezGtMOYp0bpcqpm5aQjq3PnCqz/view?usp=sharing"><b>View my résumé (PDF) →</b></a></p>
 </td>
 </tr>
