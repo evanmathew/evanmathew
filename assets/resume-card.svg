@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+<title id="title">Evan Saju Mathew — Résumé PDF</title>
+<desc id="desc">A stylized résumé document card, linking to the PDF.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1722"/><stop offset="1" stop-color="#172e38"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#76a9ad"/><stop offset="1" stop-color="#b6d4d2"/></linearGradient>
+  <filter id="shadow" x="-25%" y="-25%" width="150%" height="160%"><feDropShadow dx="0" dy="12" stdDeviation="15" flood-color="#000" flood-opacity=".35"/></filter>
+</defs>
+<rect width="960" height="540" fill="url(#bg)"/>
+<path d="M0 95H960M0 445H960M72 0V540M888 0V540" stroke="#8eb8bb" opacity=".08"/>
+<path d="M0 500L960 170M0 540L960 210" stroke="#8eb8bb" stroke-width="1.5" opacity=".07"/>
+<g font-family="Inter,Arial,sans-serif">
+  <text x="70" y="92" fill="#9fc8cb" font-size="17" font-weight="700" letter-spacing="5">CAREER DOCUMENT</text>
+  <text x="70" y="206" fill="#f2f7f7" font-size="54" font-weight="700">My</text>
+  <text x="70" y="266" fill="url(#accent)" font-size="60" font-weight="700">Résumé.</text>
+  <text x="72" y="318" fill="#b6c6ca" font-size="20">Evan Saju Mathew</text>
+  <text x="72" y="349" fill="#b6c6ca" font-size="18">Data Engineering</text>
+  <rect x="70" y="403" width="153" height="42" rx="7" fill="#8eb8bb"/>
+  <text x="146" y="430" text-anchor="middle" fill="#10252b" font-size="17" font-weight="700" letter-spacing="1">PDF DOCUMENT</text>
+</g>
+<g transform="translate(535,61)" filter="url(#shadow)">
+  <rect x="0" y="0" width="285" height="415" rx="9" fill="#f3f6f4"/>
+  <rect x="0" y="0" width="285" height="13" rx="6" fill="#78aeb0"/>
+  <rect x="27" y="37" width="173" height="12" rx="3" fill="#223a42"/>
+  <rect x="27" y="60" width="105" height="6" rx="3" fill="#83a1a4"/>
+  <path d="M27 82H258M27 178H258M27 274H258" stroke="#b9c9c7" stroke-width="1.5"/>
+  <g fill="#4d7176"><rect x="27" y="98" width="69" height="7" rx="2"/><rect x="27" y="194" width="92" height="7" rx="2"/><rect x="27" y="290" width="78" height="7" rx="2"/></g>
+  <g fill="#b3c4c2">
+    <rect x="27" y="119" width="228" height="6" rx="3"/><rect x="27" y="135" width="211" height="6" rx="3"/><rect x="27" y="151" width="171" height="6" rx="3"/>
+    <rect x="27" y="215" width="228" height="6" rx="3"/><rect x="27" y="231" width="203" height="6" rx="3"/><rect x="27" y="247" width="185" height="6" rx="3"/>
+    <rect x="27" y="311" width="228" height="6" rx="3"/><rect x="27" y="327" width="214" height="6" rx="3"/><rect x="27" y="343" width="156" height="6" rx="3"/>
+  </g>
+  <rect x="27" y="373" width="231" height="1.5" fill="#c6d2d0"/>
+  <rect x="27" y="386" width="106" height="5" rx="2.5" fill="#b3c4c2"/>
+</g>
+<g transform="translate(780,378)"><circle r="44" fill="#182d36" stroke="#87b2b6" stroke-width="2"/><text text-anchor="middle" y="7" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#ebf3f2">PDF</text></g>
+</svg>
