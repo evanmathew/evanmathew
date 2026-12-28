@@ -60,21 +60,24 @@ Data engineering-focused Analyst with three years in data-focused roles, develop
 
 ---
 
-### Personal Portfolio
+### Personal Portfolio & Résumé
 
-Explore my interactive portfolio to learn more about my experience, skills, and data engineering projects.
-
-[![Preview of Evan Saju Mathew’s personal portfolio](assets/portfolio-preview.webp)](https://evansajumathew.vercel.app/)
-
-**[Visit my portfolio →](https://evansajumathew.vercel.app/)**
-
----
-
-### LinkedIn
-
-I share walkthroughs of my data engineering projects, including how I handle late-arriving transactions and quarantine invalid records in Microsoft Fabric.
-
-**[Connect with me on LinkedIn →](https://linkedin.com/in/evansajumathew)**
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<h3>Personal Portfolio</h3>
+<p>Explore my interactive portfolio, experience, skills, and data engineering projects.</p>
+<a href="https://evansajumathew.vercel.app/"><img src="assets/portfolio-preview.webp" alt="Preview of Evan Saju Mathew’s personal portfolio" width="440"/></a>
+<p><a href="https://evansajumathew.vercel.app/"><b>Visit my portfolio →</b></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>My Résumé</h3>
+<p>View my professional experience, technical skills, projects, and qualifications.</p>
+<a href="https://drive.google.com/file/d/1SzeRPjezGtMOYp0bpcqpm5aQjq3PnCqz/view?usp=sharing"><img src="assets/resume-card.svg" alt="Evan Saju Mathew’s résumé PDF" width="440"/></a>
+<p><a href="https://drive.google.com/file/d/1SzeRPjezGtMOYp0bpcqpm5aQjq3PnCqz/view?usp=sharing"><b>View my résumé (PDF) →</b></a></p>
+</td>
+</tr>
+</table>
 
 ---
 
